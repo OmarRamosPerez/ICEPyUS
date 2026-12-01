@@ -3,33 +3,33 @@
 [![Static Badge](https://img.shields.io/badge/pypi-3.4.4-brightgreen)](https://pypi.org/project/ICEPyUS/) 
 
 
-Paquete en Python para calcular y graficar índices climáticos de precipitación ETCCDI para datos en malla (NetCDF) e in situ (TXT)
+A Python package for calculating and plotting ETCCDI climate precipitation indices using gridded (NetCDF) and in situ (TXT) data.
 
 <br><br>
 
-# Versión:
+# Version:
 3.0
 <br><br>
 
 
 
 # Tutorial
-Aquí encontrarás la definición de los índices y ejemplos de cuadernos de Jupyter. [Enlace](ejemplos/Indice.md)
+Here you will find definitions of the indices and example Jupyter notebooks. [Link](ejemplos/Indice.md)
 <br><br>
 
 
 
-# Instalación
-Puedes instalar ICEPyUS en Linux, Windows u otros sistemas utilizando los siguientes comandos.
+# Installation
+You can install ICEPyUS on Linux, Windows, or other systems using the following commands.
+
 <br><br>
-**Usando pip** (recomendado):
+**Using pip** (recommended):
 ```
 pip install --upgrade icepyus
 
 ```
 
-Verifica si el paquete se instaló con:
-
+Verify that the package has been installed by running:
 ```
 pip show icepyus
 ```
@@ -38,11 +38,11 @@ pip show icepyus
 
 
 
-# Asistencia
+# Support
+If you have any questions, please feel free to write to:
 
-Si tienes alguna pregunta, no dudes en escribir a:
 ```
 omar.ramos@unison.mx
 ```
 
-Puedes escribirme en español o inglés. 
+You may write to me in either Spanish or English.
