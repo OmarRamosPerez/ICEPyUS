@@ -1,91 +1,89 @@
-# Índices ETCCDI de Precipitación — 
+# ETCCDI Precipitation Indices —
 
-Los índices ETCCDI (Equipo de Expertos en Detección e Índices de Cambio Climático) son un conjunto estandarizado de 27 métricas climáticas. De ellos, 11 están enfocados en la "precipitación" y permiten evaluar la frecuencia, intensidad y duración de eventos extremos (como sequías o lluvias torrenciales).
+The ETCCDI (Expert Team on Climate Change Detection and Indices) indices are a standardized set of 27 climate metrics. Of these, 11 focus on "precipitation" and allow for the assessment of the frequency, intensity, and duration of extreme events (such as droughts or torrential rainfall).
 
-Estos índices se dividen en las siguientes categorías principales:
+These indices can be divided into the following main categories:
 
-| Categoría | ID | Nombre | Definición | Unidades |
+| Category | ID | Name | Definition | Units |
 |-----------|----|--------|------------|----------|
-|**Umbral o Frecuencia**|**R10mm**| Número de días de precipitación intensa | Conteo anual o estacional cuando PR ≥ 10 mm/año | días |
-|              |**R20mm**| Número de días de precipitación muy intensa | Conteo anual o estacional cuando con PR ≥ 20 mm/año | días |
+|**Threshold or Frequency**|**R10mm**| Number of heavy precipitation days | Annual or seasonal count when PR ≥ 10 mm/day | days |
+| |**R20mm**| Number of very heavy precipitation days | Annual or seasonal count when PR ≥ 20 mm/day | days |
 |-----------|----|--------|------------|----------|
-|**Absolutos**|**RX1day**| Máx. precipitación en 1 día  | Precip. máxima mensual en 1 día | mm |
-|             |**RX5day**| Máx. precipitación en 5 días | Precip. máxima mensual en 5 días | mm |
+|**Absolute**|**RX1day**| Max. 1-day precipitation | Maximum monthly 1-day precipitation | mm |
+| |**RX5day**| Max. 5-day precipitation | Maximum monthly 5-day precipitation | mm |
 |-----------|----|--------|------------|----------|
-|**Básicos**|**SDII**| Índice de intensidad diaria simple | Precip. total / días húmedos | mm/día |
-|             |**PRCPTOT**| Precipitación total anual en días húmedos | Precip. total anual de días húmedos (≥ 1 mm)  | mm |
+|**Basic**|**SDII**| Simple daily intensity index | Total precipitation / wet days | mm/day |
+| |**PRCPTOT**| Total annual precipitation on wet days | Total annual precipitation from wet days (≥ 1 mm) | mm |
 |-----------|----|--------|------------|----------|
-|**Duración**|**CDD**| Días secos consecutivos |     Máx. número de días consecutivos cuando PR < 1 mm | días |
-|            |**CWD**| Días húmedos consecutivos  | Máx. número de días consecutivos cuando PR ≥ 1 mm | días |
+|**Duration**|**CDD**| Consecutive dry days | Maximum number of consecutive days when PR < 1 mm | days |
+| |**CWD**| Consecutive wet days | Maximum number of consecutive days with PR ≥ 1 mm | days |
 |-----------|----|--------|------------|----------|
-|**Percentiles**|**R95p**| Días muy húmedos | Precip. total anual o estacional acumulada en días > percentil 95 | mm |
-|               |**R99p**| Días extremadamente húmedos | Precip. total anual o estacional acumulada en días > percentil 99 | mm |
+|**Percentiles**|**R95p**| Very wet days | Total annual or seasonal precipitation accumulated on days > 95th percentile | mm |
+| |**R99p**| Extremely wet days | Total annual or seasonal precipitation accumulated on days > 99th percentile | mm |
 
 
-Definiciones según [ETCCDI](http://etccdi.pacificclimate.org/list_27_indices.shtml)
+Definitions according to [ETCCDI](http://etccdi.pacificclimate.org/list_27_indices.shtml)
 
 <br><br>
 <!--
-Este notebook muestra cómo importar y usar las funciones del paquete .
+This notebook demonstrates how to import and use the functions from the package.
 -->
 
-El paquete `ETCCDI_precipitacion` contiene **dos módulos principales**:
+The `ETCCDI_precipitacion` package contains **two main modules**:
 
-| Módulo | Función | Descripción |
+| Module | Function | Description |
 |--------|-------|-------------|
-| `Procesamiento` | `ETCCDI_precip_malla` | Índices sobre datos en malla NetCDF (usa CDO) |
-|  | `ETCCDI_precip_in_situ` | Índices sobre datos de estación (`.txt` → `.xlsx`) |
-| `Graficamiento` | `ETCCDI_precip_plot_in_situ` | Gráficas de series temporales con tendencia (in situ) |
-|  | `ETCCDI_precip_plot_malla` | Mapas de índices y tendencias (NetCDF) |
+| `Processing` | `ETCCDI_precip_malla` | Indices for gridded NetCDF data (uses CDO) |
+| | `ETCCDI_precip_in_situ` | Indices for station data (`.txt` → `.xlsx`) |
+| `Plotting` | `ETCCDI_precip_plot_in_situ` | Time series plots with trends (in situ) |
+| | `ETCCDI_precip_plot_malla` | Maps of indices and trends (NetCDF) |
 
 ---
-**Kernel recomendado:** `ETCCDI_precipitacion`
-    
-<br><br>
-# Datos
-
-Para los ejemplos de procesamiento. 
-
-Los datos se pueden descargar de [Google Drive](https://drive.google.com/drive/folders/1wbFDAn4ynhvvTR0ZgC6kDK7mfvIKsHIN?usp=drive_link)
+**Recommended kernel:** `ETCCDI_precipitacion`
 
 <br><br>
-# Procesamiento de datos -
-    
-## Malla
-- Frecuencia [Ejemplos](Indices_Frecuencia_Malla.ipynb)
-- Absolutos [Ejemplos](Indices_Absolutos_Malla.ipynb)
-- Duración [Ejemplos](Indices_Duracion_Malla.ipynb)
-- Básicos  [Ejemplos](Indices_Basicos_Malla.ipynb)
-- Percentiles [Ejemplos](Indices_Percentiles_Malla.ipynb)
+# Data
 
-  
+For processing examples. The data can be downloaded from [Google Drive](https://drive.google.com/drive/folders/1wbFDAn4ynhvvTR0ZgC6kDK7mfvIKsHIN?usp=drive_link)
+
+<br><br>
+# Data Processing -
+
+## Gridded
+- Frequency [Examples](Indices_Frecuencia_Malla.ipynb)
+- Absolute [Examples](Indices_Absolutos_Malla.ipynb)
+- Duration [Examples](Indices_Duracion_Malla.ipynb)
+- Basic [Examples](Indices_Basicos_Malla.ipynb)
+- Percentiles [Examples](Indices_Percentiles_Malla.ipynb)
+
+
 ## In Situ
-- Frecuencia [Ejemplos](Indices_Frecuencia_In_Situ.ipynb)
-- Duración [Ejemplos](Indices_Duracion_In_Situ.ipynb)
-- Absolutos [Ejemplos](Indices_Absolutos_In_Situ.ipynb)
-- Básicos   [Ejemplos](Indices_Basicos_In_Situ.ipynb)
-- Percentiles [Ejemplos](Indices_Percentiles_In_Situ.ipynb)
+- Frequency [Examples](Indices_Frecuencia_In_Situ.ipynb)
+- Duration [Examples](Indices_Duracion_In_Situ.ipynb)
+- Absolute [Examples](Indices_Absolutos_In_Situ.ipynb)
+- Basic [Examples](Indices_Basicos_In_Situ.ipynb)
+- Percentiles [Examples](Indices_Percentiles_In_Situ.ipynb)
 
 
 <br><br>
-# Graficamiento de datos -
- Malla
-- Frecuencia [Ejemplos](Indices_Frecuencia_Malla_Plot.ipynb)
-- Absolutos [Ejemplos](Indices_Absolutos_Malla_Plot.ipynb)
-- Duración [Ejemplos](Indices_Duracion_Malla_Plot.ipynb)
-- Básicos [Ejemplos](Indices_Basicos_Malla_Plot.ipynb)
-- Percentiles [Ejemplos](Indices_Percentiles_Malla_Plot.ipynb)
-      
+# Data Plotting -
+Gridded
+- Frequency [Examples](Indices_Frecuencia_Malla_Plot.ipynb)
+- Absolute [Examples](Indices_Absolutos_Malla_Plot.ipynb)
+- Duration [Examples](Indices_Duracion_Malla_Plot.ipynb)
+- Basic [Examples](Indices_Basicos_Malla_Plot.ipynb)
+- Percentiles [Examples](Indices_Percentiles_Malla_Plot.ipynb)
+
 # In Situ
-- Frecuencia [Ejemplos](Indices_Frecuencia_In_Situ_Plot.ipynb)
-- Absolutos [Ejemplos](Indices_Absolutos_In_Situ_Plot.ipynb)
-- Duración [Ejemplos](Indices_Duracion_In_Situ_Plot.ipynb)
-- Básicos [Ejemplos](Indices_Basicos_In_Situ_Plot.ipynb)
-- Percentiles [Ejemplos](Indices_Percentiles_In_Situ_Plot.ipynb)
+- Frequency [Examples](Indices_Frecuencia_In_Situ_Plot.ipynb)
+- Absolute [Examples](Indices_Absolutos_In_Situ_Plot.ipynb)
+- Duration [Examples](Indices_Duracion_In_Situ_Plot.ipynb)
+- Basic [Examples](Indices_Basicos_In_Situ_Plot.ipynb)
+- Percentile [Examples](Indices_Percentiles_In_Situ_Plot.ipynb)
 
 
 
 <br><br>
-<!--# Replicar cuadernos de Jupyter de los ejemplos -
+<!--# Replicating the example Jupyter notebooks -
 
-[Pasos](Pasos_replicar_ejemplos.md) -->
+[Steps](Pasos_replicar_ejemplos.md) -->
