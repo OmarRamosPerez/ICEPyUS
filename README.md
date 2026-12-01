@@ -8,7 +8,7 @@ A Python package for calculating and plotting ETCCDI climate precipitation indic
 <br><br>
 
 # Version:
-3.0
+3.10
 <br><br>
 
 
