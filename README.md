@@ -2,6 +2,8 @@
 
 [![Static Badge](https://img.shields.io/badge/pypi-3.4.4-brightgreen)](https://pypi.org/project/ICEPyUS/) 
 
+[![DOI](https://zenodo.org/badge/github/1250736453.svg)](https://doi.org/10.5281/zenodo.24733192)
+
 
 A Python package for calculating and plotting ETCCDI climate precipitation indices using gridded (NetCDF) and in situ (TXT) data.
 
